@@ -1,0 +1,135 @@
+body{
+  background-color: skyblue;
+  font-family: arial;
+}
+
+/*--Text Style Set--*/
+
+h1 {
+  text-align: center;
+  font-size: 100px;
+}
+
+h2 {
+  text-align: center;
+}
+/* Background Color is set */
+
+.Nav {
+  display: flex;
+  background-color: palegreen;
+  justify-content: space-around;
+  align-items: center;
+  border-style: solid;
+  border-color: dodgerblue;
+  border-radius: 20px;
+}
+
+/* Nav Bar styling */
+
+a:link {
+  color: blue;
+}
+
+a:hover {
+  color: ;
+  text-decoration-style: wavy;
+}
+
+a:active {
+  color: red;
+}
+
+/* link styling */
+
+
+h1 {
+  color: black
+    font: 12px;
+  font-weight:750;
+  font-family: roman;
+  text-shadow: 2px 2px 4px white;
+
+}
+
+p {
+  color: 
+    font-weight: 1000;
+  font-family: roman
+
+}
+
+body {
+  background-color: skyblue;
+}
+
+/*--All Info Style Set--*/
+
+.info {
+  display: flex;
+  border-radius: 30px;
+  background-color: aqua;
+}
+
+.info1 {
+  display: flex;
+  border-style: solid;
+  border-radius: 30px;
+  background-color: aqua;
+}
+
+.facial {
+  margin: 20px;
+}
+
+.info1 img {
+  margin: 30px;
+  border-style: solid;
+  border-radius: 30px;
+}
+
+.info {
+  display: flex;
+  border-style: solid;
+  border-radius: px;
+}
+
+.facial {
+  margin: 20px;
+}
+
+/*--Different Info Item Style Set--*/
+
+.info img {
+  margin: 30px;
+  border-style: solid;
+  border-radius: 30px;
+  height: 200px;
+  width: 200px;
+  
+}
+
+.info1 img {
+  height: 200px;
+  width: 200px;
+  margin-top: 95px;
+}
+
+.info p, ol {
+  padding: 100px;
+  font-family: cursive;
+
+}
+
+.info ol {
+  font-weight: 1000;
+}
+.info1 ol {
+  font-weight: 1000;
+}
+
+.info1 p {
+  padding: 100px;
+  font-family: cursive;
+}
+

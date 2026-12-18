@@ -1,0 +1,81 @@
+body{
+  background-color: skyblue;
+  font-family: arial;
+}
+
+/* Background Color is set */
+
+.Nav {
+  display: flex;
+  background-color: burlywood;
+  justify-content: space-around;
+  align-items: center;
+  border-style: solid;
+  border-color: dodgerblue;
+  border-radius: 20px;
+}
+
+.title {
+  text-shadow: 2px 2px 4px white;
+  text-align: center;
+  font-size: 50px
+}
+/* Nav Bar styling */
+
+
+
+a:link {
+  color: blue;
+}
+
+a:hover {
+  color: white;
+  text-decoration-style: wavy;
+}
+
+a:active {
+  color: red;
+}
+
+/*--Nav Live Style Set--*/
+
+.img {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  height: 200px; 
+  margin: 20px;
+}
+
+.img img {
+  border-radius: 30px;
+  border-style: solid;
+  height: 200px;
+  
+}
+
+.summary ol {
+  text-align: left;
+}
+/*--Image & Summary Style Set--*/
+
+
+.steps {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+
+}
+
+/*--Parent Img Style Set--*/
+
+
+
+.step1, .step2, .step3, .step4, .step5, .step6, .summary {
+  border-style: solid;
+  margin: 10px;
+  border-radius: 10px;
+  background-color: aqua;
+}
+/*--Combined Img Style Set--*/
+

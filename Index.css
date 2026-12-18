@@ -1,0 +1,153 @@
+body {
+  background-color: lightblue;
+}
+/*--Background Set--*/
+
+h1 {
+  color: black;
+  font-weight: 1000;
+  font-size: 132px;
+  font-family: "Times New Roman", Times, serif;;
+  text-shadow: 4px 5px 4px white;
+  text-align: center
+}
+h3 {
+  color: forestgreen;
+  text-shadow: 1px 1px 3px black;
+  font-size: 56px;
+  font-style: italic;
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+h4 {
+  font-size: 22px;
+  text-align: center;
+  text-shadow: 1px 1px 3px black;
+  color: blue;
+
+}
+
+p {
+  color: black;
+  font-size: 20px
+    
+}
+  
+/*-- All Text Feature Set--*/
+
+
+.Nav {
+  display: flex;
+  background-color: deepskyblue;
+  justify-content: space-around;
+  align-items: center;
+  border-style: solid;
+  border-color: dodgerblue;
+  border-radius: 20px;
+}
+
+/* Nav Bar styling */
+
+a:link {
+  color: blue;
+}
+
+a:hover {
+  color: white;
+  text-decoration-style: wavy;
+}
+
+a:active {
+  color: red;
+}
+
+/* Live Nav Styling */
+
+
+.image-links a:link {
+  color: cyan;
+}
+
+.image-links a:hover img {
+  transform: scale(1.1); 
+  transition: transform 0.3s ease; 
+}
+
+.image-links a:active {
+  color: aquamarine;
+}
+
+/*--Live Image Styling--*/
+
+
+  
+.info-container {
+  display: flex;
+  flex-direction: row;
+}
+
+.box-1, .box-2 {
+  border-style: solid;
+  border-color: blue;
+  margin: 20px;
+  flex: 1;
+  align-items: center;
+  height: 500px;
+  width: 400px;
+  text-align: center;
+  border-radius: 30px;
+  background-color: white;
+}
+
+.box-2 {
+  padding: 20px;
+  box-sizing: border-box;
+  
+}
+
+.box-1 h3 {
+  margin-top: 32px;
+}
+
+.box-1 ul {
+  text-align: left;
+  margin-top: 60px;
+}
+
+.box-1 {
+  padding: 50px;
+  box-sizing: border-box;
+}
+
+/*--Container Box Styling--*/
+
+/*--Image Style Set--*/
+
+
+.image-links {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+}
+
+.image-links img {
+  height: 350px;
+  margin: 30px;
+  border-style: solid;
+  border-radius: 20px;
+}
+/*--Citation Style Set--*/
+
+.cite {
+  background-color: dodgerblue;
+  border-radius: 30px;
+  text-align: center;
+  padding: 1px;
+}
+
+
+

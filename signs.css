@@ -1,0 +1,79 @@
+body{
+  background-color: skyblue;
+  font-family: arial;
+}
+
+.title {
+  color: black;
+  font-weight: 1000;
+  font-size: 32px;
+  font-family: "Times New Roman", Times, serif;;
+  text-shadow: 2px 2px 4px white;
+  text-align: center
+}
+/* Background Color is set */
+
+.Nav {
+  display: flex;
+  background-color: palegoldenrod;
+  justify-content: space-around;
+  align-items: center;
+  border-style: solid;
+  border-color: dodgerblue;
+  border-radius: 20px;
+}
+
+/* Nav Bar styling */
+
+a:link {
+  color: blue;
+}
+
+a:hover {
+  color: white;
+  text-decoration-style: wavy;
+}
+
+a:active {
+  color: red;
+}
+
+/* link styling */
+
+.title {
+  display: flex;
+  justify-content: center;
+}
+
+/* title styling */
+
+li {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+/* list item */
+
+.lte {
+  color: forestgreen;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+/* long-term effects */
+
+img {
+  float: right
+}
+
+/* image float */
+
+img {
+  border-style: solid;
+  border-radius: 30px;
+  width: 150px;
+}
+
+.footer {
+  margin-top: 200px;
+}
